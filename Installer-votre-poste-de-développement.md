@@ -4,9 +4,11 @@
 
 ### Telechager la machine virtuelle ici
 
--   <ftp://jdev:jdev@147.210.166.205/jdev2015T6A01-full.ova>
--   <http://167.114.240.113/jdev2015T6A01-full.ova>
--   ou passez nous voir avec votre ordi et votre cable réseau...
+-   passez nous voir avec votre ordi et votre cable réseau ou votre clés USB!
+-   <ftp://jdev:jdev@147.210.166.205/jdev2015T6A01-full.ova> (5.4 Go!)
+-   <http://167.114.240.113/jdev2015T6A01-full.ova> (4.8 Go!)
+
+
 
 ### Importer une application virtuelle
 
