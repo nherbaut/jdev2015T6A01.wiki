@@ -15,14 +15,14 @@ Les 1res implémentations avec docker étaient très simples (tout était dans l
 même conteneur) et fonctionnaient correctement :), mais, celle-ci n'avait pas
 beaucoup d’intérêt :(.
 
-J'ai commencé alors à vouloir** séparer le code **dans différents conteneurs
+J'ai commencé alors à vouloir **séparer le code** dans différents conteneurs
 comme j’avais pu apprendre avec **Docker-Compose** (qui est beaucoup plus simple
 à utiliser que les simples lignes à rallonge de docker), mais à cette période le
 code que j'avais produit n'était pas suffisamment découpé.
 
 Une fois bien séparé, les testent avec plusieurs dockers n’ont pas été un franc
-succès :( , car mon code avait encore des bugs** **et qu’il était **difficile de
-débugé **une fois **avec docker**. Il était donc important de travailler avec
+succès :( , car mon code avait encore des **bugs** et qu’il était **difficile de
+débugé** une fois **avec docker**. Il était donc important de travailler avec
 une version stable du code.
 
 Une fois ceci terminé, mes 1res versions avec docker fonctionnaient :) , mais
