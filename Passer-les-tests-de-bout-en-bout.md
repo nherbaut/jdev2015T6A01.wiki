@@ -14,15 +14,18 @@ Il exite une bonne douzaine de plugin portant ce nom. Après en avoir tester que
 ## la configuration ## 
 ~~~xml
 <plugin>
-				<groupId>org.jolokia</groupId>
-				<artifactId>docker-maven-plugin</artifactId>
-				<version>0.12.0</version>
-				<configuration>
-					<images>
-						<image></image>
-						<image></image>
-						<image></image>
-                                         </images
+  <groupId>org.jolokia</groupId>
+  <artifactId>docker-maven-plugin</artifactId>
+  <version>0.12.0</version>
+  <configuration>
+    <images>
+      <image/>
+      <image/>
+      <image/>
+    </images>
+  </configuration>
+</plugin>
+
 ~~~~~~~~~
 
 La configuration de ce plugin contient plusieur images. Une de ces images est celle que nous générons à partir du goal (équivalent à un docker build)
@@ -53,6 +56,7 @@ Les mêmes configurations que nous avons détaillées pour docker-compose se ret
 <cmd>
     <shell>service mysql start &amp;&amp; mysql -u root -e "create  database mediahome;" </shell>
 </cmd>
+~~~
 etc.
 
 ## l'intégration avec les phases de maven ##
