@@ -1,7 +1,15 @@
-Voici les différentes tâches qu'il vous est demandé de réaliser dans le cadre de cet atelier.
+# Voici les différentes tâches qu'il vous est demandé de réaliser dans le cadre de cet atelier.
 
 1. [[Installer votre poste de développement]]
 1. [[Concevoir une architecture micro-service correspondant au besoin]]
-1. [[créer votre premier container et le lancer avec les autres]]
+1. [[créer votre premier container|créer votre premier container et le lancer avec les autres]]
+1. [[le lancer avec les autres]]
 1. [[implémenter la fonction de storage]]
 1. [[faire passer les tests sur la fonctions de storage]]
+
+
+# Notre retour d'expérience
+
+1. [[Le poster]]
+1. [[L'Usine Logicielle]]
+1. [[Docker]]
