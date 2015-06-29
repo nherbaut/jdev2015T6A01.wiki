@@ -7,3 +7,42 @@ exemples:
 * Pour Python https://registry.hub.docker.com/_/python/
 * Vous pouvez aussi utiliser votre disto Linux préférée (debian:stable, ubuntu:stable)
 
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+FROM ubuntu:trusty
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+# indiquer les maintainer
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+MAINTAINER SvenDowideit@home.org.au
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+# Exposez les ports que vous souhaitez partager
+
+~~~~~~~~~~~~~~~~
+EXPOSE 8080
+~~~~~~~~~~~~~~~~
+
+# Installation des dépendances supplémentaires
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+RUN apt-get update
+RUN apt-get install python-dev build-essential
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+# Copie de fichiers à partir du Host
+
+peut être utilisé pour inclure un binaire fraichement généré lors du packaging
+
+~~~~~~~~~~~~~~~~~~
+COPY ./box.jar /opt/mediahome/box.jar
+~~~~~~~~~~~~~~~~~~
+
+# Inscrivez la commande qui sera executée au lancement
+
+~~~~~~~~~~~~~~~~~~
+CMD java -jar box.jar --port 8080 
+~~~~~~~~~~~~~~~~~~
+
