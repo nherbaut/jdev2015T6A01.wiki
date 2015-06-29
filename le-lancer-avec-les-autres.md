@@ -71,7 +71,7 @@ sudo docker-compose up
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 il va se lancer sans le mode démon et donc pour l’arrêter un simple $Ctrl + c$
-fonctionne, mais on pourrait aussi utilisé
+fonctionne, mais on pourrait aussi utiliser
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 sudo docker-compose stop
