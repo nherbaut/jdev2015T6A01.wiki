@@ -1,5 +1,11 @@
 # Concevoir votre première image Docker
 
+## Commencez par créer votre dockerfile
+
+~~~~~~~
+%> touch Dockerfile
+~~~~~~~
+
 ## choix de l'image de base
 
 choisir dans le [[dockerhub|https://hub.docker.com/]] l'image de base qui correspond à ce que vous désirez.
