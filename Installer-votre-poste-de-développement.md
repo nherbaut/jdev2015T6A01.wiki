@@ -13,7 +13,7 @@ Procédure d’Installation
 
 ### Importer une application virtuelle
 
-![](<data/Capture d’écran 2015-06-29 à 14.10.15.png>)
+![](<data/0.png>)
 
 ### ​Sélectionner « jdev2015T6A01-full.ova » puis faites importer
 
@@ -23,12 +23,12 @@ Pour de meilleures performances, activez l’accélération 3D dans les paramèt
 
 ### Démarrer la VM
 
-![](<data/Capture d’écran 2015-06-29 à 14.25.28.png>)
+![](<data/1.png>)
 
 Si vous utilisez Mac ou Windows, vous aurez peut-être cette erreur faite : 
 « change Network Settings » puis ok.
 
-![](<data/Capture d’écran 2015-06-29 à 14.29.19.png>)
+![](<data/2.png>)
 
 ### Le projet cd trouve ici :
 
