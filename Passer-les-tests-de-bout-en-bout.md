@@ -53,4 +53,43 @@ Les mêmes configurations que nous avons détaillées pour docker-compose se ret
 <cmd>
     <shell>service mysql start &amp;&amp; mysql -u root -e "create  database mediahome;" </shell>
 </cmd>
-etc
+etc.
+
+## l'intégration avec les phases de maven ##
+Typiquement, les phases standard de maven sont:
+
+~~~
+validate ~ le projet est-il bien formatté?
+compile ~ le source compile-t-il ?
+test ~ les tests unitaires passent-il?
+package ~ le jar peut-il être généré? <--- en général, on s'arrête là sur les machines de développement.
+integration-test ~ le service fonctionne-t-il dans sa globalité?
+verify ~ le package satisfait à nos conditions de qualité?
+install ~ publie le binaire localement
+deploy ~ publie le binaire à l'extérieur
+~~~
+
+nos tests vont donc se brancher sur les integration-test pour prouver que le service fonctionne correctement. Pour le pouver, nous avons besoin de récupérer les images dockers des autres projets (définies dans le pom.xml), et de les executer en les liants entre elles.
+
+~~~
+<executions>
+  <execution>
+    <id>start</id>
+    <phase>pre-integration-test</phase>
+    <goals>
+      <!-- "build" should be used to create the images with the artefacts -->
+      <goal>build</goal>
+      <goal>start</goal>
+    </goals>
+  </execution>
+  <execution>
+    <id>stop</id>
+    <phase>post-integration-test</phase>
+    <goals>
+      <goal>stop</goal>
+    </goals>
+  </execution>
+</executions>
+~~~
+
+Enfin, nous executons une série de [[tests d'intégration en utilisant Junit|https://github.com/nherbaut/jdev2015T6A01/blob/master/dvd2c-box/src/test/java/com/enseirb/telecom/dngroup/dvd2c/FullStackIntegrationTest.java]].
