@@ -12,7 +12,7 @@ exemples:
 FROM ubuntu:trusty
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-# indiquer les maintainer
+# indiquer les maintainers
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 MAINTAINER SvenDowideit@home.org.au
@@ -34,7 +34,7 @@ RUN apt-get install python-dev build-essential
 
 # Copie de fichiers à partir du Host
 
-peut être utilisé pour inclure un binaire fraichement généré lors du packaging
+peut être utilisé pour inclure un binaire fraichement générés lors du packaging
 
 ~~~~~~~~~~~~~~~~~~
 COPY ./box.jar /opt/mediahome/box.jar
