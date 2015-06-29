@@ -5,7 +5,8 @@
 1. [[créer votre premier container|créer votre premier container et le lancer avec les autres]]
 1. [[le lancer avec les autres]]
 1. [[implémenter la fonction de storage]]
-1. [[faire passer les tests sur la fonctions de storage]]
+1. [[Passer les tests de service|faire passer les tests sur la fonctions de storage]]
+1. [[Passer les tests de bout en bout]]
 
 
 # Notre retour d'expérience
