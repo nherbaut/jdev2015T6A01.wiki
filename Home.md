@@ -1,4 +1,4 @@
-Vos tâches pour cet atelier:
+# Vos tâches pour cet atelier
 
 1. [[Installer votre poste de développement]]
 1. [[Concevoir une architecture micro-service correspondant au besoin]]
