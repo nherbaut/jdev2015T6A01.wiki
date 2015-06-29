@@ -1,6 +1,3 @@
-Procédure d’Installation
-========================
-
 ### Installer virtual box
 
 -   <https://www.virtualbox.org/wiki/Downloads>
